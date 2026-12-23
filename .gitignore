@@ -1,0 +1,20 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+__pycache__/
+.venv/
+
+# keys
+.env*
+!.env.example
+
+# what the app makes or downloads
+.models/
+history/
+tmp/
+videos/
+
+# your own music, outro and fonts
+assets/*
+!assets/.gitkeep
